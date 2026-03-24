@@ -1,0 +1,24 @@
+==============================================
+  MARCA FORTE — CARROSSEL DE IMAGENS
+==============================================
+
+Coloque aqui as fotos das suas marcas de gado.
+
+NOMES ESPERADOS:
+  marca1.jpg  → slide 1 do carrossel
+  marca2.jpg  → slide 2 do carrossel
+  marca3.jpg  → slide 3 do carrossel
+  marca4.jpg  → slide 4 do carrossel
+
+DICAS:
+  - Fotos no formato JPG ou PNG
+  - Resolução ideal: 800x800px ou superior
+  - Fundo escuro ou neutro fica mais bonito
+  - Pode usar fotos tiradas no celular normalmente
+
+QUER MAIS DE 4 FOTOS?
+  Abra o index.html, copie um bloco <div class="carousel-slide">
+  e adicione mais slides. Não esqueça de adicionar mais
+  bolinhas (.carousel-dot) também.
+
+==============================================
